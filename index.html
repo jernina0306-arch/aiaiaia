@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 視覺概念生成器</title>
+  <style>
+    /* 基礎排版與深色質感設計 */
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background-color: #121212;
+      color: #f0f0f0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 50px 20px;
+      margin: 0;
+    }
+    h1 {
+      letter-spacing: 2px;
+      font-weight: 400;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #888;
+      margin-bottom: 30px;
+    }
+    .container {
+      background-color: #1e1e1e;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      width: 100%;
+      max-width: 500px;
+    }
+    /* 表單元件美化 */
+    input[type="text"], select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      background-color: #2a2a2a;
+      border: 1px solid #444;
+      color: #fff;
+      border-radius: 6px;
+      box-sizing: border-box;
+      font-size: 16px;
+    }
+    button {
+      width: 100%;
+      padding: 14px;
+      background-color: #00ffcc;
+      color: #000;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #00ccaa;
+    }
+    /* 圖片展示區 */
+    #imageContainer {
+      margin-top: 30px;
+      width: 100%;
+      text-align: center;
+    }
+    #generatedImage {
+      max-width: 100%;
+      border-radius: 8px;
+      display: none;
+      box-shadow: 0 5px 15px rgba(0,255,204,0.2);
+    }
+    .loading {
+      display: none;
+      color: #00ffcc;
+      margin-top: 20px;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>AI 視覺概念生成器</h1>
+  <p>輸入畫面主體並選擇風格，一鍵生成設計靈感</p>
+
+  <div class="container">
